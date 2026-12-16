@@ -1,0 +1,6 @@
+{
+  "architectures": ["Monolithic", "3D Chiplet", "3.5D CoWoS", "3.5D EMIB"],
+  "flows": ["DoD", "DoW", "WoW"],
+  "dram_layers": 4,
+  "hb_yield": 0.95
+}
