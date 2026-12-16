@@ -16,7 +16,7 @@ python3 src/carbon_estimate.py examples/4hi.json --output outputs/4hi.csv
 ## Structure
 
 ```text
-mocha_v1/
+MOCHA_V1/
 ├── src/
 │   ├── carbon_estimate.py       # Command-line entry point
 │   └── carbon_model/
