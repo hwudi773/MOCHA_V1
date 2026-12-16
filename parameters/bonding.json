@@ -1,0 +1,12 @@
+{
+  "placement_time_s": 10.0,
+  "bonding_time_s": 1200.0,
+  "power_kw": 50.0,
+  "carbon_intensity_g_per_kwh": 581.0,
+  "pad_energy_kwh_per_cm2": 0.5,
+  "pad_sides": 1,
+  "pad_pitch_um": 3.0,
+  "pad_diameter_um": 3.0,
+  "dod_bonding_group": 8,
+  "wafer_batch_size": 1000
+}

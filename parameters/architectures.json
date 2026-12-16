@@ -1,0 +1,32 @@
+{
+  "Monolithic": {
+    "logic_node": "5", "dram_node": "16",
+    "logic_area_mm2": 796.15, "dram_area_mm2": 805.19,
+    "logic_test_carbon_g": 0.02, "dram_test_carbon_g": 0.005,
+    "stack_area_mm2": 805.19, "stacks_per_package": 1,
+    "package_type": "OS", "package_chip_area_mm2": 805.19
+  },
+  "3D Chiplet": {
+    "logic_node": "5", "dram_node": "16",
+    "logic_area_mm2": 265.35, "dram_area_mm2": 265.35,
+    "logic_test_carbon_g": 0.01, "dram_test_carbon_g": 0.002,
+    "stack_area_mm2": 265.30, "stacks_per_package": 4,
+    "package_type": "OS", "package_chip_area_mm2": 1816.91
+  },
+  "3.5D CoWoS": {
+    "logic_node": "5", "dram_node": "16",
+    "logic_area_mm2": 265.35, "dram_area_mm2": 265.35,
+    "logic_test_carbon_g": 0.01, "dram_test_carbon_g": 0.002,
+    "stack_area_mm2": 265.30, "stacks_per_package": 4,
+    "package_type": "CoWoS", "package_chip_area_mm2": 1196.51,
+    "interposer_area_mm2": 1196.51
+  },
+  "3.5D EMIB": {
+    "logic_node": "5", "dram_node": "16",
+    "logic_area_mm2": 265.35, "dram_area_mm2": 265.35,
+    "logic_test_carbon_g": 0.01, "dram_test_carbon_g": 0.002,
+    "stack_area_mm2": 265.30, "stacks_per_package": 4,
+    "package_type": "EMIB", "package_chip_area_mm2": 1196.51,
+    "interposer_area_mm2": 131.1
+  }
+}
